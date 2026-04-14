@@ -3,6 +3,11 @@
 ## 📌 Objective
 To predict product sales based on advertising budget using machine learning.
 
+To analyze the impact of different advertising channels such as TV, Radio, and Newspaper on sales  
+To perform data preprocessing and visualization for better understanding of the dataset  
+To build and evaluate a Linear Regression model for accurate sales prediction  
+To provide insights that can help businesses optimize their marketing strategies  
+
 ## 🛠 Tools & Technologies
 - Python
 - Pandas
